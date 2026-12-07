@@ -20,7 +20,7 @@ distlib==0.4.3
     # via virtualenv
 docutils==0.23
     # via readme-renderer
-filelock==4.2.9
+filelock==4.3.0
     # via
     #   python-discovery
     #   virtualenv
